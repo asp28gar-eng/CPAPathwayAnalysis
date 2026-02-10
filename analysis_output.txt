@@ -1,0 +1,64 @@
+Loading data...
+Original shape: (208, 72)
+Cleaned shape: (206, 72)
+Verifying metadata removal: First 5 rows of cleaned data:
+             StartDate              EndDate      Status  ...  Q23 Q48  Q49
+0  2025-11-21 01:28:41  2025-11-21 01:37:23  IP Address  ...  NaN  No  Yes
+1  2025-11-21 04:34:09  2025-11-21 04:56:07  IP Address  ...    5  No   No
+2  2025-11-21 04:46:56  2025-11-21 05:00:11  IP Address  ...    8  No   No
+3  2025-11-21 05:52:22  2025-11-21 06:04:41  IP Address  ...    6  No   No
+4  2025-11-21 06:29:55  2025-11-21 06:39:43  IP Address  ...    2  No  Yes
+
+[5 rows x 72 columns]
+
+--- Analyzing 'Hardest to Replace' ---
+Mean Ranks (Lower = Harder to Replace):
+CPA Exam Preparation             2.702128
+Technical Accounting Skills      2.787234
+Interaction with Faculty         3.446809
+Networking Opportunities         3.595745
+Soft Skills (Leadership/Comm)    4.170213
+Internship/Recruitment           4.297872
+dtype: float64
+Saved 'hardest_to_replace.png'
+
+--- Analyzing 'Lifetime Earnings' ---
+Lifetime Earnings Beliefs:
+Q55
+Probably yes          91
+Definitely yes        56
+Might or might not    37
+Probably not          13
+Definitely not         3
+Name: count, dtype: int64
+Saved 'lifetime_earnings.png'
+
+--- Text Mining for Themes: Confidence, Credibility, Leadership ---
+Total text responses analyzed: 591
+
+Theme: Confidence
+Count: 8
+Examples:
+  1. "A specialized degree such as the MAcc provides confidence that an individual studied specific courses in accounting. This add value to a CPA certification."
+  2. "More book learning and exposure to many types of problems in a low-risk environment, both of which will likely increase confidence as well"
+  3. "I believe a graduate accounting degree will be valuable because it can strengthen my career advancement opportunities, increase my confidence in pursuing better job options, and improve my ability to negotiate salary."
+  4. "Thinking back to the mindset I had from the start, this degree is not only a path to where I want to be, but also a way to expand my knowledge. With this being the second-to-last class in the program, I can confidently say I have gained a lot of knowledge especially in this class."
+  5. "Even without a credit requirement, I think many people will choose to do graduate coursework as a CPA prep method. Making sure as many classes as possible are directly tailored to the six possible exams could be appealing to many people. Even if no significant changes need to be made to specific courses, adding some kind of note in the course description (like a bolded "This course will help prepare students for exam AUD" or something like that) could help students know what courses to pick to prepare for which exams, and could help make students more confident that this program and the specific courses would be helpful for their CPA prep"
+
+Theme: Credibility
+Count: 6
+Examples:
+  1. "'- Enhanced credibility for international roles, especially in organizations that value advanced academic qualifications alongside professional certifications."
+  2. "Completing my graduate education opens the door to higher-level leadership roles that would have been more difficult to access without an advanced degree. Positions such as Controller, Director of Accounting, and eventually CFO become more attainable with the broader strategic, analytical, and managerial skill set developed through graduate coursework. It also strengthens my credibility in the finance and accounting field, which is especially important when pursuing roles that require oversight of complex operations or cross-functional teams."
+  3. "Completing a graduate accounting degree will open the door for me to pursue financial analyst roles. Without this advanced training, especially since my bachelor’s isn’t in accounting, I wouldn’t have the technical foundation or credibility needed for those positions."
+  4. "It made it seem less special, and I am worried it would decrease credibility."
+  5. "The reputation of TAMUCC and the graduate program being online."
+
+Theme: Leadership
+Count: 30
+Examples:
+  1. "I’ve thought about graduate school many times, but the main thing that stops me is the cost. I come from a low-income family, so I wouldn’t have any help paying for it. Taking out loans would mean putting myself in debt that could take years to pay off, and that’s a huge weight to think about. I’ve also looked at the benefits. I know graduate school can lead to higher pay or better job opportunities, but those benefits usually don’t show up right away. From what I’ve seen in my own work experience, promotions can depend on education, but they also depend a lot on experience. I’ve worked alongside people with degrees, and we often start in the same place and move up at the same pace. I’ve also seen people reach high positions without an undergraduate or graduate degree at all. So when I compare the cost, the debt, and the time to see any payoff to where I am now and the experience I’m gaining, graduate school doesn’t feel like the right choice for me personally."
+  2. "I have hesitance to enroll in a graduate program immediately after completing my BBA due to the costs. I would like to pay down my student loans before taking out more loans to fund a graduate degree. I do believe that having a graduate degree would provide more opportunity for me in my career, and ultimately lead to a higher salary."
+  3. "I’ve spent a lot of time thinking about the costs and benefits of attending graduate school. On the cost side, there’s obviously tuition and fees, which can be expensive, and the time I would spend in school could mean less time working and earning money. I also think about lost income from taking time away from a full-time job, as well as the effort and stress of balancing school with work and personal life.  On the benefit side, I focus on the long-term advantages. A graduate degree could increase my expected salary, open up opportunities for promotions, and make me more competitive in my field. I also consider the knowledge and skills I would gain, which could help me run my own business or take on leadership roles in the future. Overall, I’ve tried to weigh the immediate financial and time costs against the potential for career growth and personal development over the long term."
+  4. "I think that attending graduate school offers many important benefits, such as gaining more advanced experience in the field, increasing future earning potential, expanding professional networks, and creating opportunities for career advancement. However, they're also challenges to consider. For instance, pursuing graduate school may lead to reduced income since many students need to cut back on work hours to manage coursework and academic responsibilities. Also, graduate school can be difficult to balance with other major life goals, such as starting a family, purchasing a home, to beginning a business, which means it may limit personal growth in other areas during that time."
+  5. "I expect a graduate degree to increase my earning potential and accelerate career advancement, since many leadership roles in accounting require a master's degree. I see this as an investment in my future. In the long run, I think that the benefits will outweigh the cost."
